@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "sourceUrl": "https://app.anamai.moph.go.th/podfoon/api/cleanroom/roomlists",
-  "asOf": "2026-11-20",
-  "fetchedAt": "2026-11-20T09:37:10.629Z",
+  "asOf": "2026-11-30",
+  "fetchedAt": "2026-11-30T02:06:06.810Z",
   "refreshSchedule": "Friday evening; manual upload for Saturday onward",
-  "qualifyingAtUpdate": 213,
+  "qualifyingAtUpdate": 208,
   "rows": [
     {
       "SnapshotRow": 1,
@@ -19,16 +19,6 @@
     {
       "SnapshotRow": 2,
       "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ยางตลาด",
-      "Subdistrict": "ยางตลาด",
-      "Type": "อาคารสถานศึกษา",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2025-11-21"
-    },
-    {
-      "SnapshotRow": 3,
-      "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เชียงขวัญ",
       "Subdistrict": "พระธาตุ",
@@ -37,7 +27,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 4,
+      "SnapshotRow": 3,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "แกดำ",
@@ -47,7 +37,7 @@
       "SelfAssessment": "2026-07-31"
     },
     {
-      "SnapshotRow": 5,
+      "SnapshotRow": 4,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -57,7 +47,7 @@
       "SelfAssessment": "2026-03-06"
     },
     {
-      "SnapshotRow": 6,
+      "SnapshotRow": 5,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -67,7 +57,7 @@
       "SelfAssessment": "2026-06-23"
     },
     {
-      "SnapshotRow": 7,
+      "SnapshotRow": 6,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -77,7 +67,7 @@
       "SelfAssessment": "2026-02-12"
     },
     {
-      "SnapshotRow": 8,
+      "SnapshotRow": 7,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "แกดำ",
@@ -87,7 +77,7 @@
       "SelfAssessment": "2026-07-31"
     },
     {
-      "SnapshotRow": 9,
+      "SnapshotRow": 8,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "ชื่นชม",
@@ -97,7 +87,7 @@
       "SelfAssessment": "2026-07-27"
     },
     {
-      "SnapshotRow": 10,
+      "SnapshotRow": 9,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "หนองฮี",
@@ -107,7 +97,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 11,
+      "SnapshotRow": 10,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ยางตลาด",
@@ -117,7 +107,7 @@
       "SelfAssessment": "2026-10-06"
     },
     {
-      "SnapshotRow": 12,
+      "SnapshotRow": 11,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -127,7 +117,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 13,
+      "SnapshotRow": 12,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "กมลาไสย",
@@ -137,7 +127,7 @@
       "SelfAssessment": "2026-10-14"
     },
     {
-      "SnapshotRow": 14,
+      "SnapshotRow": 13,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "ทุ่งเขาหลวง",
@@ -147,7 +137,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 15,
+      "SnapshotRow": 14,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "สหัสขันธ์",
@@ -157,7 +147,7 @@
       "SelfAssessment": "2026-10-07"
     },
     {
-      "SnapshotRow": 16,
+      "SnapshotRow": 15,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "วาปีปทุม",
@@ -167,7 +157,7 @@
       "SelfAssessment": "2026-08-03"
     },
     {
-      "SnapshotRow": 17,
+      "SnapshotRow": 16,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -177,7 +167,7 @@
       "SelfAssessment": "2026-01-21"
     },
     {
-      "SnapshotRow": 18,
+      "SnapshotRow": 17,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ดอนจาน",
@@ -187,7 +177,7 @@
       "SelfAssessment": "2026-10-16"
     },
     {
-      "SnapshotRow": 19,
+      "SnapshotRow": 18,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -197,7 +187,7 @@
       "SelfAssessment": "2026-06-06"
     },
     {
-      "SnapshotRow": 20,
+      "SnapshotRow": 19,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -207,7 +197,7 @@
       "SelfAssessment": "2026-03-06"
     },
     {
-      "SnapshotRow": 21,
+      "SnapshotRow": 20,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -217,7 +207,7 @@
       "SelfAssessment": "2025-12-08"
     },
     {
-      "SnapshotRow": 22,
+      "SnapshotRow": 21,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -227,7 +217,7 @@
       "SelfAssessment": "2026-10-14"
     },
     {
-      "SnapshotRow": 23,
+      "SnapshotRow": 22,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -237,7 +227,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 24,
+      "SnapshotRow": 23,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -247,7 +237,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 25,
+      "SnapshotRow": 24,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -257,7 +247,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 26,
+      "SnapshotRow": 25,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "วาปีปทุม",
@@ -267,7 +257,7 @@
       "SelfAssessment": "2026-08-03"
     },
     {
-      "SnapshotRow": 27,
+      "SnapshotRow": 26,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ฆ้องชัย",
@@ -277,7 +267,7 @@
       "SelfAssessment": "2025-12-02"
     },
     {
-      "SnapshotRow": 28,
+      "SnapshotRow": 27,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เชียงยืน",
@@ -287,17 +277,7 @@
       "SelfAssessment": "2026-01-28"
     },
     {
-      "SnapshotRow": 29,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2025-11-20"
-    },
-    {
-      "SnapshotRow": 30,
+      "SnapshotRow": 28,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "นาเชือก",
@@ -307,7 +287,7 @@
       "SelfAssessment": "2026-01-27"
     },
     {
-      "SnapshotRow": 31,
+      "SnapshotRow": 29,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -317,7 +297,7 @@
       "SelfAssessment": "2026-01-05"
     },
     {
-      "SnapshotRow": 32,
+      "SnapshotRow": 30,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เมืองร้อยเอ็ด",
@@ -327,7 +307,7 @@
       "SelfAssessment": "2026-01-08"
     },
     {
-      "SnapshotRow": 33,
+      "SnapshotRow": 31,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "บรบือ",
@@ -337,7 +317,7 @@
       "SelfAssessment": "2026-01-21"
     },
     {
-      "SnapshotRow": 34,
+      "SnapshotRow": 32,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -347,7 +327,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 35,
+      "SnapshotRow": 33,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -357,7 +337,7 @@
       "SelfAssessment": "2026-01-15"
     },
     {
-      "SnapshotRow": 36,
+      "SnapshotRow": 34,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -367,7 +347,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 37,
+      "SnapshotRow": 35,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -377,7 +357,7 @@
       "SelfAssessment": "2026-01-19"
     },
     {
-      "SnapshotRow": 38,
+      "SnapshotRow": 36,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -387,7 +367,7 @@
       "SelfAssessment": "2026-09-11"
     },
     {
-      "SnapshotRow": 39,
+      "SnapshotRow": 37,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "โพธิ์ชัย",
@@ -397,7 +377,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 40,
+      "SnapshotRow": 38,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "สุวรรณภูมิ",
@@ -407,7 +387,7 @@
       "SelfAssessment": "2026-01-20"
     },
     {
-      "SnapshotRow": 41,
+      "SnapshotRow": 39,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -417,7 +397,7 @@
       "SelfAssessment": "2026-02-06"
     },
     {
-      "SnapshotRow": 42,
+      "SnapshotRow": 40,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -427,7 +407,7 @@
       "SelfAssessment": "2026-09-07"
     },
     {
-      "SnapshotRow": 43,
+      "SnapshotRow": 41,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -437,7 +417,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 44,
+      "SnapshotRow": 42,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -447,7 +427,7 @@
       "SelfAssessment": "2026-01-15"
     },
     {
-      "SnapshotRow": 45,
+      "SnapshotRow": 43,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "จังหาร",
@@ -457,7 +437,7 @@
       "SelfAssessment": "2026-03-05"
     },
     {
-      "SnapshotRow": 46,
+      "SnapshotRow": 44,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "นาดูน",
@@ -467,7 +447,7 @@
       "SelfAssessment": "2026-02-06"
     },
     {
-      "SnapshotRow": 47,
+      "SnapshotRow": 45,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "สหัสขันธ์",
@@ -477,7 +457,7 @@
       "SelfAssessment": "2026-10-07"
     },
     {
-      "SnapshotRow": 48,
+      "SnapshotRow": 46,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -487,7 +467,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 49,
+      "SnapshotRow": 47,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -497,7 +477,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 50,
+      "SnapshotRow": 48,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "ยางสีสุราช",
@@ -507,7 +487,7 @@
       "SelfAssessment": "2026-01-22"
     },
     {
-      "SnapshotRow": 51,
+      "SnapshotRow": 49,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "ปทุมรัตต์",
@@ -517,7 +497,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 52,
+      "SnapshotRow": 50,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เชียงยืน",
@@ -527,7 +507,7 @@
       "SelfAssessment": "2025-12-24"
     },
     {
-      "SnapshotRow": 53,
+      "SnapshotRow": 51,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "โกสุมพิสัย",
@@ -537,7 +517,7 @@
       "SelfAssessment": "2026-03-10"
     },
     {
-      "SnapshotRow": 54,
+      "SnapshotRow": 52,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เชียงยืน",
@@ -547,7 +527,7 @@
       "SelfAssessment": "2026-03-16"
     },
     {
-      "SnapshotRow": 55,
+      "SnapshotRow": 53,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "กุดรัง",
@@ -557,7 +537,7 @@
       "SelfAssessment": "2026-01-28"
     },
     {
-      "SnapshotRow": 56,
+      "SnapshotRow": 54,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -567,7 +547,7 @@
       "SelfAssessment": "2026-08-19"
     },
     {
-      "SnapshotRow": 57,
+      "SnapshotRow": 55,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -577,7 +557,7 @@
       "SelfAssessment": "2026-03-17"
     },
     {
-      "SnapshotRow": 58,
+      "SnapshotRow": 56,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -587,7 +567,7 @@
       "SelfAssessment": "2026-07-21"
     },
     {
-      "SnapshotRow": 59,
+      "SnapshotRow": 57,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "พล",
@@ -597,7 +577,7 @@
       "SelfAssessment": "2026-10-27"
     },
     {
-      "SnapshotRow": 60,
+      "SnapshotRow": 58,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "หนองนาคำ",
@@ -607,7 +587,7 @@
       "SelfAssessment": "2026-11-10"
     },
     {
-      "SnapshotRow": 61,
+      "SnapshotRow": 59,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "จตุรพักตรพิมาน",
@@ -617,7 +597,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 62,
+      "SnapshotRow": 60,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -625,6 +605,26 @@
       "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
       "EvaluationResult": "ผ่าน",
       "SelfAssessment": "2026-03-18"
+    },
+    {
+      "SnapshotRow": 61,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เกษตรวิสัย",
+      "Subdistrict": "เกษตรวิสัย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-10"
+    },
+    {
+      "SnapshotRow": 62,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "พล",
+      "Subdistrict": "เมืองพล",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-27"
     },
     {
       "SnapshotRow": 63,
@@ -650,26 +650,6 @@
       "SnapshotRow": 65,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
-      "District": "เกษตรวิสัย",
-      "Subdistrict": "เกษตรวิสัย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 66,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "พล",
-      "Subdistrict": "เมืองพล",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-27"
-    },
-    {
-      "SnapshotRow": 67,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
       "District": "เมืองร้อยเอ็ด",
       "Subdistrict": "ในเมือง",
       "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
@@ -677,7 +657,7 @@
       "SelfAssessment": "2026-02-04"
     },
     {
-      "SnapshotRow": 68,
+      "SnapshotRow": 66,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "นามน",
@@ -687,7 +667,7 @@
       "SelfAssessment": "2026-10-01"
     },
     {
-      "SnapshotRow": 69,
+      "SnapshotRow": 67,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -697,7 +677,7 @@
       "SelfAssessment": "2026-02-12"
     },
     {
-      "SnapshotRow": 70,
+      "SnapshotRow": 68,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "หนองฮี",
@@ -707,7 +687,7 @@
       "SelfAssessment": "2026-04-01"
     },
     {
-      "SnapshotRow": 71,
+      "SnapshotRow": 69,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "สามชัย",
@@ -717,7 +697,7 @@
       "SelfAssessment": "2026-10-16"
     },
     {
-      "SnapshotRow": 72,
+      "SnapshotRow": 70,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -727,7 +707,7 @@
       "SelfAssessment": "2026-01-05"
     },
     {
-      "SnapshotRow": 73,
+      "SnapshotRow": 71,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "หนองกุงศรี",
@@ -737,7 +717,7 @@
       "SelfAssessment": "2026-10-12"
     },
     {
-      "SnapshotRow": 74,
+      "SnapshotRow": 72,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "บรบือ",
@@ -747,7 +727,7 @@
       "SelfAssessment": "2026-07-31"
     },
     {
-      "SnapshotRow": 75,
+      "SnapshotRow": 73,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -757,7 +737,7 @@
       "SelfAssessment": "2025-12-09"
     },
     {
-      "SnapshotRow": 76,
+      "SnapshotRow": 74,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "โพนทราย",
@@ -767,7 +747,7 @@
       "SelfAssessment": "2026-02-16"
     },
     {
-      "SnapshotRow": 77,
+      "SnapshotRow": 75,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -777,7 +757,7 @@
       "SelfAssessment": "2026-03-06"
     },
     {
-      "SnapshotRow": 78,
+      "SnapshotRow": 76,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "พล",
@@ -787,17 +767,7 @@
       "SelfAssessment": "2026-10-27"
     },
     {
-      "SnapshotRow": 79,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2025-11-24"
-    },
-    {
-      "SnapshotRow": 80,
+      "SnapshotRow": 77,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -807,7 +777,7 @@
       "SelfAssessment": "2026-01-20"
     },
     {
-      "SnapshotRow": 81,
+      "SnapshotRow": 78,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "อาจสามารถ",
@@ -817,7 +787,7 @@
       "SelfAssessment": "2026-02-09"
     },
     {
-      "SnapshotRow": 82,
+      "SnapshotRow": 79,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "พระยืน",
@@ -827,7 +797,7 @@
       "SelfAssessment": "2026-11-09"
     },
     {
-      "SnapshotRow": 83,
+      "SnapshotRow": 80,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -837,7 +807,7 @@
       "SelfAssessment": "2026-03-06"
     },
     {
-      "SnapshotRow": 84,
+      "SnapshotRow": 81,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "แวงน้อย",
@@ -847,7 +817,7 @@
       "SelfAssessment": "2026-05-18"
     },
     {
-      "SnapshotRow": 85,
+      "SnapshotRow": 82,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -857,7 +827,7 @@
       "SelfAssessment": "2025-12-08"
     },
     {
-      "SnapshotRow": 86,
+      "SnapshotRow": 83,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -867,7 +837,7 @@
       "SelfAssessment": "2026-09-07"
     },
     {
-      "SnapshotRow": 87,
+      "SnapshotRow": 84,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "โพนทอง",
@@ -877,7 +847,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 88,
+      "SnapshotRow": 85,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -887,7 +857,7 @@
       "SelfAssessment": "2026-09-07"
     },
     {
-      "SnapshotRow": 89,
+      "SnapshotRow": 86,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "แวงน้อย",
@@ -897,7 +867,7 @@
       "SelfAssessment": "2026-11-06"
     },
     {
-      "SnapshotRow": 90,
+      "SnapshotRow": 87,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -907,7 +877,7 @@
       "SelfAssessment": "2026-03-06"
     },
     {
-      "SnapshotRow": 91,
+      "SnapshotRow": 88,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "พยัคฆภูมิพิสัย",
@@ -917,7 +887,7 @@
       "SelfAssessment": "2026-01-23"
     },
     {
-      "SnapshotRow": 92,
+      "SnapshotRow": 89,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "บรบือ",
@@ -927,7 +897,7 @@
       "SelfAssessment": "2026-08-03"
     },
     {
-      "SnapshotRow": 93,
+      "SnapshotRow": 90,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -937,7 +907,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 94,
+      "SnapshotRow": 91,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -947,17 +917,7 @@
       "SelfAssessment": "2026-04-20"
     },
     {
-      "SnapshotRow": 95,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "เมืองมหาสารคาม",
-      "Subdistrict": "แวงน่าง",
-      "Type": "อาคารสำนักงาน",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2025-11-20"
-    },
-    {
-      "SnapshotRow": 96,
+      "SnapshotRow": 92,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -967,7 +927,7 @@
       "SelfAssessment": "2026-07-20"
     },
     {
-      "SnapshotRow": 97,
+      "SnapshotRow": 93,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "โพนทราย",
@@ -977,7 +937,7 @@
       "SelfAssessment": "2025-12-26"
     },
     {
-      "SnapshotRow": 98,
+      "SnapshotRow": 94,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -987,7 +947,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 99,
+      "SnapshotRow": 95,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -997,7 +957,7 @@
       "SelfAssessment": "2026-03-06"
     },
     {
-      "SnapshotRow": 100,
+      "SnapshotRow": 96,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "คำม่วง",
@@ -1007,7 +967,7 @@
       "SelfAssessment": "2026-09-11"
     },
     {
-      "SnapshotRow": 101,
+      "SnapshotRow": 97,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "ทุ่งเขาหลวง",
@@ -1017,7 +977,7 @@
       "SelfAssessment": "2026-02-13"
     },
     {
-      "SnapshotRow": 102,
+      "SnapshotRow": 98,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -1027,7 +987,7 @@
       "SelfAssessment": "2026-05-25"
     },
     {
-      "SnapshotRow": 103,
+      "SnapshotRow": 99,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -1037,7 +997,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 104,
+      "SnapshotRow": 100,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1047,7 +1007,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 105,
+      "SnapshotRow": 101,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -1057,7 +1017,7 @@
       "SelfAssessment": "2026-01-05"
     },
     {
-      "SnapshotRow": 106,
+      "SnapshotRow": 102,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "วาปีปทุม",
@@ -1067,7 +1027,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 107,
+      "SnapshotRow": 103,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -1077,7 +1037,7 @@
       "SelfAssessment": "2026-01-05"
     },
     {
-      "SnapshotRow": 108,
+      "SnapshotRow": 104,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "แวงน้อย",
@@ -1087,7 +1047,7 @@
       "SelfAssessment": "2026-11-16"
     },
     {
-      "SnapshotRow": 109,
+      "SnapshotRow": 105,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -1097,7 +1057,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 110,
+      "SnapshotRow": 106,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ฆ้องชัย",
@@ -1107,7 +1067,7 @@
       "SelfAssessment": "2026-09-28"
     },
     {
-      "SnapshotRow": 111,
+      "SnapshotRow": 107,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1117,7 +1077,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 112,
+      "SnapshotRow": 108,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เชียงยืน",
@@ -1127,7 +1087,7 @@
       "SelfAssessment": "2026-03-16"
     },
     {
-      "SnapshotRow": 113,
+      "SnapshotRow": 109,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "แกดำ",
@@ -1137,7 +1097,7 @@
       "SelfAssessment": "2026-02-03"
     },
     {
-      "SnapshotRow": 114,
+      "SnapshotRow": 110,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "ชื่นชม",
@@ -1147,7 +1107,7 @@
       "SelfAssessment": "2026-07-27"
     },
     {
-      "SnapshotRow": 115,
+      "SnapshotRow": 111,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "กมลาไสย",
@@ -1157,7 +1117,7 @@
       "SelfAssessment": "2026-06-25"
     },
     {
-      "SnapshotRow": 116,
+      "SnapshotRow": 112,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -1167,7 +1127,7 @@
       "SelfAssessment": "2026-04-02"
     },
     {
-      "SnapshotRow": 117,
+      "SnapshotRow": 113,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -1177,7 +1137,7 @@
       "SelfAssessment": "2026-05-08"
     },
     {
-      "SnapshotRow": 118,
+      "SnapshotRow": 114,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "สุวรรณภูมิ",
@@ -1187,7 +1147,7 @@
       "SelfAssessment": "2026-02-09"
     },
     {
-      "SnapshotRow": 119,
+      "SnapshotRow": 115,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "กุดรัง",
@@ -1197,7 +1157,7 @@
       "SelfAssessment": "2026-01-20"
     },
     {
-      "SnapshotRow": 120,
+      "SnapshotRow": 116,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "สมเด็จ",
@@ -1207,7 +1167,7 @@
       "SelfAssessment": "2026-09-28"
     },
     {
-      "SnapshotRow": 121,
+      "SnapshotRow": 117,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "นาคู",
@@ -1217,7 +1177,7 @@
       "SelfAssessment": "2026-10-19"
     },
     {
-      "SnapshotRow": 122,
+      "SnapshotRow": 118,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "ปทุมรัตต์",
@@ -1227,7 +1187,7 @@
       "SelfAssessment": "2026-02-09"
     },
     {
-      "SnapshotRow": 123,
+      "SnapshotRow": 119,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "โกสุมพิสัย",
@@ -1237,7 +1197,7 @@
       "SelfAssessment": "2026-01-27"
     },
     {
-      "SnapshotRow": 124,
+      "SnapshotRow": 120,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "กุฉินารายณ์",
@@ -1247,7 +1207,7 @@
       "SelfAssessment": "2026-10-21"
     },
     {
-      "SnapshotRow": 125,
+      "SnapshotRow": 121,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1257,17 +1217,7 @@
       "SelfAssessment": "2026-02-12"
     },
     {
-      "SnapshotRow": 126,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2025-11-20"
-    },
-    {
-      "SnapshotRow": 127,
+      "SnapshotRow": 122,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "สุวรรณภูมิ",
@@ -1277,7 +1227,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 128,
+      "SnapshotRow": 123,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -1287,7 +1237,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 129,
+      "SnapshotRow": 124,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "โพนทอง",
@@ -1297,7 +1247,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 130,
+      "SnapshotRow": 125,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1307,7 +1257,7 @@
       "SelfAssessment": "2026-01-15"
     },
     {
-      "SnapshotRow": 131,
+      "SnapshotRow": 126,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -1317,7 +1267,7 @@
       "SelfAssessment": "2026-05-08"
     },
     {
-      "SnapshotRow": 132,
+      "SnapshotRow": 127,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "โกสุมพิสัย",
@@ -1327,7 +1277,7 @@
       "SelfAssessment": "2026-01-27"
     },
     {
-      "SnapshotRow": 133,
+      "SnapshotRow": 128,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1337,7 +1287,7 @@
       "SelfAssessment": "2026-02-12"
     },
     {
-      "SnapshotRow": 134,
+      "SnapshotRow": 129,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1347,7 +1297,7 @@
       "SelfAssessment": "2026-01-22"
     },
     {
-      "SnapshotRow": 135,
+      "SnapshotRow": 130,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -1357,7 +1307,7 @@
       "SelfAssessment": "2026-05-12"
     },
     {
-      "SnapshotRow": 136,
+      "SnapshotRow": 131,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เมืองร้อยเอ็ด",
@@ -1367,7 +1317,7 @@
       "SelfAssessment": "2026-03-10"
     },
     {
-      "SnapshotRow": 137,
+      "SnapshotRow": 132,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ท่าคันโท",
@@ -1377,7 +1327,7 @@
       "SelfAssessment": "2026-10-14"
     },
     {
-      "SnapshotRow": 138,
+      "SnapshotRow": 133,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1387,7 +1337,7 @@
       "SelfAssessment": "2026-07-21"
     },
     {
-      "SnapshotRow": 139,
+      "SnapshotRow": 134,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1397,7 +1347,7 @@
       "SelfAssessment": "2026-01-23"
     },
     {
-      "SnapshotRow": 140,
+      "SnapshotRow": 135,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เมืองร้อยเอ็ด",
@@ -1407,7 +1357,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 141,
+      "SnapshotRow": 136,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ห้วยเม็ก",
@@ -1417,7 +1367,7 @@
       "SelfAssessment": "2026-09-11"
     },
     {
-      "SnapshotRow": 142,
+      "SnapshotRow": 137,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เชียงยืน",
@@ -1427,7 +1377,7 @@
       "SelfAssessment": "2026-01-27"
     },
     {
-      "SnapshotRow": 143,
+      "SnapshotRow": 138,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "กันทรวิชัย",
@@ -1437,7 +1387,7 @@
       "SelfAssessment": "2026-01-29"
     },
     {
-      "SnapshotRow": 144,
+      "SnapshotRow": 139,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "นาดูน",
@@ -1447,7 +1397,7 @@
       "SelfAssessment": "2026-07-31"
     },
     {
-      "SnapshotRow": 145,
+      "SnapshotRow": 140,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1457,7 +1407,7 @@
       "SelfAssessment": "2025-12-08"
     },
     {
-      "SnapshotRow": 146,
+      "SnapshotRow": 141,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "จตุรพักตรพิมาน",
@@ -1467,7 +1417,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 147,
+      "SnapshotRow": 142,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "หนองฮี",
@@ -1477,7 +1427,7 @@
       "SelfAssessment": "2026-04-01"
     },
     {
-      "SnapshotRow": 148,
+      "SnapshotRow": 143,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "หนองกุงศรี",
@@ -1487,7 +1437,7 @@
       "SelfAssessment": "2025-12-24"
     },
     {
-      "SnapshotRow": 149,
+      "SnapshotRow": 144,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "หนองพอก",
@@ -1497,7 +1447,7 @@
       "SelfAssessment": "2026-01-09"
     },
     {
-      "SnapshotRow": 150,
+      "SnapshotRow": 145,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "โพนทราย",
@@ -1507,7 +1457,7 @@
       "SelfAssessment": "2026-02-16"
     },
     {
-      "SnapshotRow": 151,
+      "SnapshotRow": 146,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1517,7 +1467,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 152,
+      "SnapshotRow": 147,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -1527,7 +1477,7 @@
       "SelfAssessment": "2026-01-05"
     },
     {
-      "SnapshotRow": 153,
+      "SnapshotRow": 148,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -1537,7 +1487,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 154,
+      "SnapshotRow": 149,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "นาเชือก",
@@ -1547,7 +1497,7 @@
       "SelfAssessment": "2026-01-27"
     },
     {
-      "SnapshotRow": 155,
+      "SnapshotRow": 150,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "บ้านไผ่",
@@ -1557,7 +1507,7 @@
       "SelfAssessment": "2026-11-02"
     },
     {
-      "SnapshotRow": 156,
+      "SnapshotRow": 151,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "คำม่วง",
@@ -1567,7 +1517,7 @@
       "SelfAssessment": "2026-09-14"
     },
     {
-      "SnapshotRow": 157,
+      "SnapshotRow": 152,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "วาปีปทุม",
@@ -1577,7 +1527,7 @@
       "SelfAssessment": "2026-08-03"
     },
     {
-      "SnapshotRow": 158,
+      "SnapshotRow": 153,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -1587,7 +1537,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 159,
+      "SnapshotRow": 154,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "สุวรรณภูมิ",
@@ -1597,7 +1547,7 @@
       "SelfAssessment": "2026-02-09"
     },
     {
-      "SnapshotRow": 160,
+      "SnapshotRow": 155,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "พล",
@@ -1607,7 +1557,7 @@
       "SelfAssessment": "2026-10-27"
     },
     {
-      "SnapshotRow": 161,
+      "SnapshotRow": 156,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "อาจสามารถ",
@@ -1617,7 +1567,7 @@
       "SelfAssessment": "2026-02-09"
     },
     {
-      "SnapshotRow": 162,
+      "SnapshotRow": 157,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -1627,7 +1577,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 163,
+      "SnapshotRow": 158,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ท่าคันโท",
@@ -1637,7 +1587,7 @@
       "SelfAssessment": "2026-10-09"
     },
     {
-      "SnapshotRow": 164,
+      "SnapshotRow": 159,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ยางตลาด",
@@ -1647,7 +1597,7 @@
       "SelfAssessment": "2026-10-06"
     },
     {
-      "SnapshotRow": 165,
+      "SnapshotRow": 160,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เสลภูมิ",
@@ -1657,7 +1607,7 @@
       "SelfAssessment": "2026-02-09"
     },
     {
-      "SnapshotRow": 166,
+      "SnapshotRow": 161,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "ชื่นชม",
@@ -1667,7 +1617,7 @@
       "SelfAssessment": "2026-07-27"
     },
     {
-      "SnapshotRow": 167,
+      "SnapshotRow": 162,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1677,7 +1627,7 @@
       "SelfAssessment": "2025-12-08"
     },
     {
-      "SnapshotRow": 168,
+      "SnapshotRow": 163,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ร่องคำ",
@@ -1687,7 +1637,7 @@
       "SelfAssessment": "2026-10-16"
     },
     {
-      "SnapshotRow": 169,
+      "SnapshotRow": 164,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "ธวัชบุรี",
@@ -1697,7 +1647,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 170,
+      "SnapshotRow": 165,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "แวงใหญ่",
@@ -1707,7 +1657,7 @@
       "SelfAssessment": "2026-05-18"
     },
     {
-      "SnapshotRow": 171,
+      "SnapshotRow": 166,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -1717,7 +1667,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 172,
+      "SnapshotRow": 167,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1727,7 +1677,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 173,
+      "SnapshotRow": 168,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ฆ้องชัย",
@@ -1737,7 +1687,7 @@
       "SelfAssessment": "2026-09-23"
     },
     {
-      "SnapshotRow": 174,
+      "SnapshotRow": 169,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "กุดรัง",
@@ -1747,7 +1697,7 @@
       "SelfAssessment": "2026-02-16"
     },
     {
-      "SnapshotRow": 175,
+      "SnapshotRow": 170,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1757,7 +1707,7 @@
       "SelfAssessment": "2025-12-23"
     },
     {
-      "SnapshotRow": 176,
+      "SnapshotRow": 171,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -1767,7 +1717,7 @@
       "SelfAssessment": "2026-01-15"
     },
     {
-      "SnapshotRow": 177,
+      "SnapshotRow": 172,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "สีชมพู",
@@ -1777,7 +1727,7 @@
       "SelfAssessment": "2026-09-10"
     },
     {
-      "SnapshotRow": 178,
+      "SnapshotRow": 173,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -1787,7 +1737,7 @@
       "SelfAssessment": "2026-01-05"
     },
     {
-      "SnapshotRow": 179,
+      "SnapshotRow": 174,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -1797,7 +1747,7 @@
       "SelfAssessment": "2026-01-21"
     },
     {
-      "SnapshotRow": 180,
+      "SnapshotRow": 175,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "กระนวน",
@@ -1807,7 +1757,7 @@
       "SelfAssessment": "2026-11-03"
     },
     {
-      "SnapshotRow": 181,
+      "SnapshotRow": 176,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เชียงขวัญ",
@@ -1817,7 +1767,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 182,
+      "SnapshotRow": 177,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "แวงใหญ่",
@@ -1827,7 +1777,7 @@
       "SelfAssessment": "2026-05-12"
     },
     {
-      "SnapshotRow": 183,
+      "SnapshotRow": 178,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "แวงน้อย",
@@ -1837,7 +1787,7 @@
       "SelfAssessment": "2026-11-06"
     },
     {
-      "SnapshotRow": 184,
+      "SnapshotRow": 179,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -1847,7 +1797,7 @@
       "SelfAssessment": "2025-12-08"
     },
     {
-      "SnapshotRow": 185,
+      "SnapshotRow": 180,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "พล",
@@ -1857,7 +1807,7 @@
       "SelfAssessment": "2026-10-27"
     },
     {
-      "SnapshotRow": 186,
+      "SnapshotRow": 181,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -1867,7 +1817,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 187,
+      "SnapshotRow": 182,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "กันทรวิชัย",
@@ -1877,7 +1827,7 @@
       "SelfAssessment": "2026-01-28"
     },
     {
-      "SnapshotRow": 188,
+      "SnapshotRow": 183,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "วาปีปทุม",
@@ -1887,7 +1837,7 @@
       "SelfAssessment": "2026-08-03"
     },
     {
-      "SnapshotRow": 189,
+      "SnapshotRow": 184,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "หนองกุงศรี",
@@ -1897,7 +1847,7 @@
       "SelfAssessment": "2026-08-13"
     },
     {
-      "SnapshotRow": 190,
+      "SnapshotRow": 185,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "คำม่วง",
@@ -1907,7 +1857,7 @@
       "SelfAssessment": "2026-10-01"
     },
     {
-      "SnapshotRow": 191,
+      "SnapshotRow": 186,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "ยางสีสุราช",
@@ -1917,7 +1867,7 @@
       "SelfAssessment": "2026-01-22"
     },
     {
-      "SnapshotRow": 192,
+      "SnapshotRow": 187,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -1927,7 +1877,7 @@
       "SelfAssessment": "2026-06-04"
     },
     {
-      "SnapshotRow": 193,
+      "SnapshotRow": 188,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ยางตลาด",
@@ -1937,7 +1887,7 @@
       "SelfAssessment": "2026-10-06"
     },
     {
-      "SnapshotRow": 194,
+      "SnapshotRow": 189,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ห้วยผึ้ง",
@@ -1947,7 +1897,7 @@
       "SelfAssessment": "2026-10-19"
     },
     {
-      "SnapshotRow": 195,
+      "SnapshotRow": 190,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เขาวง",
@@ -1957,7 +1907,7 @@
       "SelfAssessment": "2026-09-11"
     },
     {
-      "SnapshotRow": 196,
+      "SnapshotRow": 191,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -1967,7 +1917,7 @@
       "SelfAssessment": "2026-01-15"
     },
     {
-      "SnapshotRow": 197,
+      "SnapshotRow": 192,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "ชื่นชม",
@@ -1977,7 +1927,7 @@
       "SelfAssessment": "2026-01-23"
     },
     {
-      "SnapshotRow": 198,
+      "SnapshotRow": 193,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "สุวรรณภูมิ",
@@ -1987,7 +1937,7 @@
       "SelfAssessment": "2026-02-09"
     },
     {
-      "SnapshotRow": 199,
+      "SnapshotRow": 194,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -1997,7 +1947,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 200,
+      "SnapshotRow": 195,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -2007,7 +1957,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 201,
+      "SnapshotRow": 196,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "วาปีปทุม",
@@ -2017,7 +1967,7 @@
       "SelfAssessment": "2026-08-03"
     },
     {
-      "SnapshotRow": 202,
+      "SnapshotRow": 197,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ห้วยเม็ก",
@@ -2027,7 +1977,7 @@
       "SelfAssessment": "2026-10-21"
     },
     {
-      "SnapshotRow": 203,
+      "SnapshotRow": 198,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -2037,7 +1987,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 204,
+      "SnapshotRow": 199,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "โพนทราย",
@@ -2047,7 +1997,7 @@
       "SelfAssessment": "2026-02-16"
     },
     {
-      "SnapshotRow": 205,
+      "SnapshotRow": 200,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -2057,7 +2007,7 @@
       "SelfAssessment": "2025-12-12"
     },
     {
-      "SnapshotRow": 206,
+      "SnapshotRow": 201,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -2067,7 +2017,7 @@
       "SelfAssessment": "2026-01-15"
     },
     {
-      "SnapshotRow": 207,
+      "SnapshotRow": 202,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -2077,7 +2027,7 @@
       "SelfAssessment": "2026-09-11"
     },
     {
-      "SnapshotRow": 208,
+      "SnapshotRow": 203,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เมืองร้อยเอ็ด",
@@ -2087,7 +2037,7 @@
       "SelfAssessment": "2026-04-08"
     },
     {
-      "SnapshotRow": 209,
+      "SnapshotRow": 204,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ท่าคันโท",
@@ -2097,7 +2047,7 @@
       "SelfAssessment": "2026-10-14"
     },
     {
-      "SnapshotRow": 210,
+      "SnapshotRow": 205,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เมืองร้อยเอ็ด",
@@ -2107,7 +2057,7 @@
       "SelfAssessment": "2026-03-10"
     },
     {
-      "SnapshotRow": 211,
+      "SnapshotRow": 206,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "กุดรัง",
@@ -2117,7 +2067,7 @@
       "SelfAssessment": "2026-01-20"
     },
     {
-      "SnapshotRow": 212,
+      "SnapshotRow": 207,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "สุวรรณภูมิ",
@@ -2127,7 +2077,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 213,
+      "SnapshotRow": 208,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "โกสุมพิสัย",
