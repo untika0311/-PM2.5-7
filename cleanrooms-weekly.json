@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "sourceUrl": "https://app.anamai.moph.go.th/podfoon/api/cleanroom/roomlists",
-  "asOf": "2026-12-28",
-  "fetchedAt": "2026-12-28T02:04:25.866Z",
+  "asOf": "2026-12-30",
+  "fetchedAt": "2026-12-30T02:42:43.666Z",
   "refreshSchedule": "Friday evening; manual upload for Saturday onward",
-  "qualifyingAtUpdate": 222,
+  "qualifyingAtUpdate": 231,
   "rows": [
     {
       "SnapshotRow": 1,
@@ -150,6 +150,16 @@
       "SnapshotRow": 15,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
+      "District": "ธวัชบุรี",
+      "Subdistrict": "ธงธานี",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-28"
+    },
+    {
+      "SnapshotRow": 16,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
       "Subdistrict": "พนมไพร",
       "Type": "อาคารสำนักงาน",
@@ -157,7 +167,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 16,
+      "SnapshotRow": 17,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "กมลาไสย",
@@ -167,7 +177,7 @@
       "SelfAssessment": "2026-10-14"
     },
     {
-      "SnapshotRow": 17,
+      "SnapshotRow": 18,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "ทุ่งเขาหลวง",
@@ -177,7 +187,27 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 18,
+      "SnapshotRow": 19,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ธวัชบุรี",
+      "Subdistrict": "ธงธานี",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-28"
+    },
+    {
+      "SnapshotRow": 20,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เมืองร้อยเอ็ด",
+      "Subdistrict": "ในเมือง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-28"
+    },
+    {
+      "SnapshotRow": 21,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "สหัสขันธ์",
@@ -187,7 +217,7 @@
       "SelfAssessment": "2026-10-07"
     },
     {
-      "SnapshotRow": 19,
+      "SnapshotRow": 22,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "วาปีปทุม",
@@ -197,7 +227,7 @@
       "SelfAssessment": "2026-08-03"
     },
     {
-      "SnapshotRow": 20,
+      "SnapshotRow": 23,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -207,7 +237,7 @@
       "SelfAssessment": "2026-01-21"
     },
     {
-      "SnapshotRow": 21,
+      "SnapshotRow": 24,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ดอนจาน",
@@ -217,7 +247,7 @@
       "SelfAssessment": "2026-10-16"
     },
     {
-      "SnapshotRow": 22,
+      "SnapshotRow": 25,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -227,7 +257,7 @@
       "SelfAssessment": "2026-06-06"
     },
     {
-      "SnapshotRow": 23,
+      "SnapshotRow": 26,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -237,7 +267,7 @@
       "SelfAssessment": "2026-03-06"
     },
     {
-      "SnapshotRow": 24,
+      "SnapshotRow": 27,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -247,7 +277,7 @@
       "SelfAssessment": "2026-10-14"
     },
     {
-      "SnapshotRow": 25,
+      "SnapshotRow": 28,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -257,7 +287,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 26,
+      "SnapshotRow": 29,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -267,7 +297,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 27,
+      "SnapshotRow": 30,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -277,7 +307,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 28,
+      "SnapshotRow": 31,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "วาปีปทุม",
@@ -287,7 +317,7 @@
       "SelfAssessment": "2026-08-03"
     },
     {
-      "SnapshotRow": 29,
+      "SnapshotRow": 32,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เมืองสรวง",
@@ -297,7 +327,7 @@
       "SelfAssessment": "2026-12-09"
     },
     {
-      "SnapshotRow": 30,
+      "SnapshotRow": 33,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -307,7 +337,7 @@
       "SelfAssessment": "2026-12-14"
     },
     {
-      "SnapshotRow": 31,
+      "SnapshotRow": 34,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เชียงยืน",
@@ -317,7 +347,7 @@
       "SelfAssessment": "2026-01-28"
     },
     {
-      "SnapshotRow": 32,
+      "SnapshotRow": 35,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "ศรีสมเด็จ",
@@ -327,7 +357,7 @@
       "SelfAssessment": "2026-12-22"
     },
     {
-      "SnapshotRow": 33,
+      "SnapshotRow": 36,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "นาเชือก",
@@ -337,7 +367,7 @@
       "SelfAssessment": "2026-01-27"
     },
     {
-      "SnapshotRow": 34,
+      "SnapshotRow": 37,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -347,7 +377,7 @@
       "SelfAssessment": "2026-01-05"
     },
     {
-      "SnapshotRow": 35,
+      "SnapshotRow": 38,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ห้วยผึ้ง",
@@ -357,7 +387,7 @@
       "SelfAssessment": "2026-11-30"
     },
     {
-      "SnapshotRow": 36,
+      "SnapshotRow": 39,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เมืองร้อยเอ็ด",
@@ -367,7 +397,7 @@
       "SelfAssessment": "2026-01-08"
     },
     {
-      "SnapshotRow": 37,
+      "SnapshotRow": 40,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "บรบือ",
@@ -377,7 +407,7 @@
       "SelfAssessment": "2026-01-21"
     },
     {
-      "SnapshotRow": 38,
+      "SnapshotRow": 41,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "กมลาไสย",
@@ -387,7 +417,7 @@
       "SelfAssessment": "2026-12-17"
     },
     {
-      "SnapshotRow": 39,
+      "SnapshotRow": 42,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -397,7 +427,17 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 40,
+      "SnapshotRow": 43,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ธวัชบุรี",
+      "Subdistrict": "นิเวศน์",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-28"
+    },
+    {
+      "SnapshotRow": 44,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -407,7 +447,7 @@
       "SelfAssessment": "2026-01-15"
     },
     {
-      "SnapshotRow": 41,
+      "SnapshotRow": 45,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เสลภูมิ",
@@ -417,7 +457,7 @@
       "SelfAssessment": "2026-12-11"
     },
     {
-      "SnapshotRow": 42,
+      "SnapshotRow": 46,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -427,7 +467,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 43,
+      "SnapshotRow": 47,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -437,7 +477,7 @@
       "SelfAssessment": "2026-01-19"
     },
     {
-      "SnapshotRow": 44,
+      "SnapshotRow": 48,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -447,7 +487,7 @@
       "SelfAssessment": "2026-09-11"
     },
     {
-      "SnapshotRow": 45,
+      "SnapshotRow": 49,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "โพธิ์ชัย",
@@ -457,7 +497,7 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 46,
+      "SnapshotRow": 50,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "สุวรรณภูมิ",
@@ -467,7 +507,7 @@
       "SelfAssessment": "2026-01-20"
     },
     {
-      "SnapshotRow": 47,
+      "SnapshotRow": 51,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -477,7 +517,7 @@
       "SelfAssessment": "2026-02-06"
     },
     {
-      "SnapshotRow": 48,
+      "SnapshotRow": 52,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -487,7 +527,7 @@
       "SelfAssessment": "2026-09-07"
     },
     {
-      "SnapshotRow": 49,
+      "SnapshotRow": 53,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -497,7 +537,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 50,
+      "SnapshotRow": 54,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เมืองกาฬสินธุ์",
@@ -507,7 +547,7 @@
       "SelfAssessment": "2026-01-15"
     },
     {
-      "SnapshotRow": 51,
+      "SnapshotRow": 55,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "จังหาร",
@@ -517,7 +557,7 @@
       "SelfAssessment": "2026-12-05"
     },
     {
-      "SnapshotRow": 52,
+      "SnapshotRow": 56,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "นาดูน",
@@ -527,7 +567,7 @@
       "SelfAssessment": "2026-02-06"
     },
     {
-      "SnapshotRow": 53,
+      "SnapshotRow": 57,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "สหัสขันธ์",
@@ -537,7 +577,7 @@
       "SelfAssessment": "2026-10-07"
     },
     {
-      "SnapshotRow": 54,
+      "SnapshotRow": 58,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -547,7 +587,7 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 55,
+      "SnapshotRow": 59,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -557,7 +597,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 56,
+      "SnapshotRow": 60,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "ยางสีสุราช",
@@ -567,7 +607,7 @@
       "SelfAssessment": "2026-01-22"
     },
     {
-      "SnapshotRow": 57,
+      "SnapshotRow": 61,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "ปทุมรัตต์",
@@ -577,7 +617,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 58,
+      "SnapshotRow": 62,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "เขาวง",
@@ -587,7 +627,7 @@
       "SelfAssessment": "2026-12-15"
     },
     {
-      "SnapshotRow": 59,
+      "SnapshotRow": 63,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -597,7 +637,7 @@
       "SelfAssessment": "2026-03-06"
     },
     {
-      "SnapshotRow": 60,
+      "SnapshotRow": 64,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "โกสุมพิสัย",
@@ -607,7 +647,7 @@
       "SelfAssessment": "2026-03-10"
     },
     {
-      "SnapshotRow": 61,
+      "SnapshotRow": 65,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เชียงยืน",
@@ -617,7 +657,7 @@
       "SelfAssessment": "2026-03-16"
     },
     {
-      "SnapshotRow": 62,
+      "SnapshotRow": 66,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "กุดรัง",
@@ -627,7 +667,7 @@
       "SelfAssessment": "2026-01-28"
     },
     {
-      "SnapshotRow": 63,
+      "SnapshotRow": 67,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -637,7 +677,7 @@
       "SelfAssessment": "2026-08-19"
     },
     {
-      "SnapshotRow": 64,
+      "SnapshotRow": 68,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -647,7 +687,7 @@
       "SelfAssessment": "2026-03-17"
     },
     {
-      "SnapshotRow": 65,
+      "SnapshotRow": 69,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -657,7 +697,7 @@
       "SelfAssessment": "2026-07-21"
     },
     {
-      "SnapshotRow": 66,
+      "SnapshotRow": 70,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "พล",
@@ -667,7 +707,7 @@
       "SelfAssessment": "2026-10-27"
     },
     {
-      "SnapshotRow": 67,
+      "SnapshotRow": 71,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "หนองนาคำ",
@@ -677,7 +717,7 @@
       "SelfAssessment": "2026-11-10"
     },
     {
-      "SnapshotRow": 68,
+      "SnapshotRow": 72,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "จตุรพักตรพิมาน",
@@ -687,7 +727,7 @@
       "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 69,
+      "SnapshotRow": 73,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -697,47 +737,47 @@
       "SelfAssessment": "2026-03-18"
     },
     {
-      "SnapshotRow": 70,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เกษตรวิสัย",
-      "Subdistrict": "เกษตรวิสัย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 71,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "พล",
-      "Subdistrict": "เมืองพล",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-27"
-    },
-    {
-      "SnapshotRow": 72,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เกษตรวิสัย",
-      "Subdistrict": "เกษตรวิสัย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 73,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "พล",
-      "Subdistrict": "เมืองพล",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-27"
-    },
-    {
       "SnapshotRow": 74,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เกษตรวิสัย",
+      "Subdistrict": "เกษตรวิสัย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-10"
+    },
+    {
+      "SnapshotRow": 75,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "พล",
+      "Subdistrict": "เมืองพล",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-27"
+    },
+    {
+      "SnapshotRow": 76,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เกษตรวิสัย",
+      "Subdistrict": "เกษตรวิสัย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-10"
+    },
+    {
+      "SnapshotRow": 77,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "พล",
+      "Subdistrict": "เมืองพล",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-27"
+    },
+    {
+      "SnapshotRow": 78,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เมืองร้อยเอ็ด",
@@ -747,7 +787,17 @@
       "SelfAssessment": "2026-02-04"
     },
     {
-      "SnapshotRow": 75,
+      "SnapshotRow": 79,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ธวัชบุรี",
+      "Subdistrict": "ธงธานี",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-28"
+    },
+    {
+      "SnapshotRow": 80,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "นามน",
@@ -757,7 +807,7 @@
       "SelfAssessment": "2026-10-01"
     },
     {
-      "SnapshotRow": 76,
+      "SnapshotRow": 81,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -767,7 +817,7 @@
       "SelfAssessment": "2026-02-12"
     },
     {
-      "SnapshotRow": 77,
+      "SnapshotRow": 82,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "หนองฮี",
@@ -777,7 +827,7 @@
       "SelfAssessment": "2026-04-01"
     },
     {
-      "SnapshotRow": 78,
+      "SnapshotRow": 83,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "สามชัย",
@@ -787,7 +837,7 @@
       "SelfAssessment": "2026-10-16"
     },
     {
-      "SnapshotRow": 79,
+      "SnapshotRow": 84,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "พนมไพร",
@@ -797,7 +847,7 @@
       "SelfAssessment": "2026-01-05"
     },
     {
-      "SnapshotRow": 80,
+      "SnapshotRow": 85,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "หนองกุงศรี",
@@ -807,7 +857,7 @@
       "SelfAssessment": "2026-10-12"
     },
     {
-      "SnapshotRow": 81,
+      "SnapshotRow": 86,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "บรบือ",
@@ -817,7 +867,7 @@
       "SelfAssessment": "2026-07-31"
     },
     {
-      "SnapshotRow": 82,
+      "SnapshotRow": 87,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "โพนทราย",
@@ -827,7 +877,7 @@
       "SelfAssessment": "2026-02-16"
     },
     {
-      "SnapshotRow": 83,
+      "SnapshotRow": 88,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
       "District": "ร่องคำ",
@@ -837,7 +887,7 @@
       "SelfAssessment": "2026-12-13"
     },
     {
-      "SnapshotRow": 84,
+      "SnapshotRow": 89,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -847,7 +897,7 @@
       "SelfAssessment": "2026-03-06"
     },
     {
-      "SnapshotRow": 85,
+      "SnapshotRow": 90,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เสลภูมิ",
@@ -857,7 +907,7 @@
       "SelfAssessment": "2026-12-11"
     },
     {
-      "SnapshotRow": 86,
+      "SnapshotRow": 91,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "พล",
@@ -867,7 +917,7 @@
       "SelfAssessment": "2026-10-27"
     },
     {
-      "SnapshotRow": 87,
+      "SnapshotRow": 92,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "เมืองมหาสารคาม",
@@ -877,7 +927,7 @@
       "SelfAssessment": "2026-01-20"
     },
     {
-      "SnapshotRow": 88,
+      "SnapshotRow": 93,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "อาจสามารถ",
@@ -887,7 +937,7 @@
       "SelfAssessment": "2026-02-09"
     },
     {
-      "SnapshotRow": 89,
+      "SnapshotRow": 94,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "พระยืน",
@@ -897,7 +947,7 @@
       "SelfAssessment": "2026-11-09"
     },
     {
-      "SnapshotRow": 90,
+      "SnapshotRow": 95,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -905,56 +955,6 @@
       "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
       "EvaluationResult": "ผ่าน",
       "SelfAssessment": "2026-03-06"
-    },
-    {
-      "SnapshotRow": 91,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "แวงน้อย",
-      "Subdistrict": "ละหานนา",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-05-18"
-    },
-    {
-      "SnapshotRow": 92,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "เมืองกาฬสินธุ์",
-      "Subdistrict": "กาฬสินธุ์",
-      "Type": "อาคารสถานศึกษา",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-07"
-    },
-    {
-      "SnapshotRow": 93,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "โพนทอง",
-      "Subdistrict": "สระนกแก้ว",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 94,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "เมืองกาฬสินธุ์",
-      "Subdistrict": "กาฬสินธุ์",
-      "Type": "อาคารสถานที่จำหน่ายอาหารและเครื่องดื่ม",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-07"
-    },
-    {
-      "SnapshotRow": 95,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-01"
     },
     {
       "SnapshotRow": 96,
@@ -964,37 +964,37 @@
       "Subdistrict": "ละหานนา",
       "Type": "สถานบริการสาธารณสุข",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-11-06"
+      "SelfAssessment": "2026-05-18"
     },
     {
       "SnapshotRow": 97,
       "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ท่าพระ",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "Province": "กาฬสินธุ์",
+      "District": "เมืองกาฬสินธุ์",
+      "Subdistrict": "กาฬสินธุ์",
+      "Type": "อาคารสถานศึกษา",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-03-06"
+      "SelfAssessment": "2026-09-07"
     },
     {
       "SnapshotRow": 98,
       "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "พยัคฆภูมิพิสัย",
-      "Subdistrict": "ปะหลาน",
+      "Province": "ร้อยเอ็ด",
+      "District": "โพนทอง",
+      "Subdistrict": "สระนกแก้ว",
       "Type": "สถานบริการสาธารณสุข",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-23"
+      "SelfAssessment": "2026-02-10"
     },
     {
       "SnapshotRow": 99,
       "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "บรบือ",
-      "Subdistrict": "บรบือ",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "Province": "กาฬสินธุ์",
+      "District": "เมืองกาฬสินธุ์",
+      "Subdistrict": "กาฬสินธุ์",
+      "Type": "อาคารสถานที่จำหน่ายอาหารและเครื่องดื่ม",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-08-03"
+      "SelfAssessment": "2026-09-07"
     },
     {
       "SnapshotRow": 100,
@@ -1002,912 +1002,12 @@
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
       "Subdistrict": "ในเมือง",
-      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
+      "Type": "สถานบริการสาธารณสุข",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-04-17"
+      "SelfAssessment": "2026-12-01"
     },
     {
       "SnapshotRow": 101,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ท่าพระ",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-16"
-    },
-    {
-      "SnapshotRow": 102,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ศิลา",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-04-20"
-    },
-    {
-      "SnapshotRow": 103,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "เมืองกาฬสินธุ์",
-      "Subdistrict": "กาฬสินธุ์",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-07-20"
-    },
-    {
-      "SnapshotRow": 104,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-04-17"
-    },
-    {
-      "SnapshotRow": 105,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ท่าพระ",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-03-06"
-    },
-    {
-      "SnapshotRow": 106,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "คำม่วง",
-      "Subdistrict": "ทุ่งคลอง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-11"
-    },
-    {
-      "SnapshotRow": 107,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เมยวดี",
-      "Subdistrict": "เมยวดี",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-08"
-    },
-    {
-      "SnapshotRow": 108,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "ทุ่งเขาหลวง",
-      "Subdistrict": "ทุ่งเขาหลวง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-13"
-    },
-    {
-      "SnapshotRow": 109,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "เมืองมหาสารคาม",
-      "Subdistrict": "แวงน่าง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-05-25"
-    },
-    {
-      "SnapshotRow": 110,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "พนมไพร",
-      "Subdistrict": "โคกสว่าง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-11"
-    },
-    {
-      "SnapshotRow": 111,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-04-17"
-    },
-    {
-      "SnapshotRow": 112,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "พนมไพร",
-      "Subdistrict": "พนมไพร",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-05"
-    },
-    {
-      "SnapshotRow": 113,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "วาปีปทุม",
-      "Subdistrict": "หนองแสง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-11"
-    },
-    {
-      "SnapshotRow": 114,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "พนมไพร",
-      "Subdistrict": "พนมไพร",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-05"
-    },
-    {
-      "SnapshotRow": 115,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "แวงน้อย",
-      "Subdistrict": "แวงน้อย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-11-16"
-    },
-    {
-      "SnapshotRow": 116,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เกษตรวิสัย",
-      "Subdistrict": "เกษตรวิสัย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 117,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ฆ้องชัย",
-      "Subdistrict": "ฆ้องชัยพัฒนา",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-28"
-    },
-    {
-      "SnapshotRow": 118,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-04-17"
-    },
-    {
-      "SnapshotRow": 119,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "เชียงยืน",
-      "Subdistrict": "เชียงยืน",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-03-16"
-    },
-    {
-      "SnapshotRow": 120,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "แกดำ",
-      "Subdistrict": "แกดำ",
-      "Type": "อาคารสำนักงาน",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-03"
-    },
-    {
-      "SnapshotRow": 121,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "ชื่นชม",
-      "Subdistrict": "ชื่นชม",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-07-27"
-    },
-    {
-      "SnapshotRow": 122,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "กมลาไสย",
-      "Subdistrict": "กมลาไสย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-06-25"
-    },
-    {
-      "SnapshotRow": 123,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "เมืองกาฬสินธุ์",
-      "Subdistrict": "ไผ่",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-04-02"
-    },
-    {
-      "SnapshotRow": 124,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "เมืองมหาสารคาม",
-      "Subdistrict": "",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-05-08"
-    },
-    {
-      "SnapshotRow": 125,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "สุวรรณภูมิ",
-      "Subdistrict": "ทุ่งศรีเมือง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-09"
-    },
-    {
-      "SnapshotRow": 126,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "กุดรัง",
-      "Subdistrict": "กุดรัง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-20"
-    },
-    {
-      "SnapshotRow": 127,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "สมเด็จ",
-      "Subdistrict": "สมเด็จ",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-28"
-    },
-    {
-      "SnapshotRow": 128,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "นาคู",
-      "Subdistrict": "นาคู",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-19"
-    },
-    {
-      "SnapshotRow": 129,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "ปทุมรัตต์",
-      "Subdistrict": "บัวแดง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-09"
-    },
-    {
-      "SnapshotRow": 130,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "โกสุมพิสัย",
-      "Subdistrict": "หัวขวาง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-27"
-    },
-    {
-      "SnapshotRow": 131,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "กุฉินารายณ์",
-      "Subdistrict": "บัวขาว",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-21"
-    },
-    {
-      "SnapshotRow": 132,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ท่าพระ",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-12"
-    },
-    {
-      "SnapshotRow": 133,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "สุวรรณภูมิ",
-      "Subdistrict": "สระคู",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 134,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "พนมไพร",
-      "Subdistrict": "สระแก้ว",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-11"
-    },
-    {
-      "SnapshotRow": 135,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "โพนทอง",
-      "Subdistrict": "แวง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-11"
-    },
-    {
-      "SnapshotRow": 136,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-15"
-    },
-    {
-      "SnapshotRow": 137,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "เมืองมหาสารคาม",
-      "Subdistrict": "แก่งเลิงจาน",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-05-08"
-    },
-    {
-      "SnapshotRow": 138,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "โกสุมพิสัย",
-      "Subdistrict": "หัวขวาง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-27"
-    },
-    {
-      "SnapshotRow": 139,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ท่าพระ",
-      "Type": "อาคารสถานศึกษา",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-12"
-    },
-    {
-      "SnapshotRow": 140,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-22"
-    },
-    {
-      "SnapshotRow": 141,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "เมืองมหาสารคาม",
-      "Subdistrict": "แวงน่าง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-05-12"
-    },
-    {
-      "SnapshotRow": 142,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เมืองร้อยเอ็ด",
-      "Subdistrict": "ในเมือง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-03-10"
-    },
-    {
-      "SnapshotRow": 143,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ท่าคันโท",
-      "Subdistrict": "กุงเก่า",
-      "Type": "อาคารสถานศึกษา",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-14"
-    },
-    {
-      "SnapshotRow": 144,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "เมืองเก่า",
-      "Type": "อาคารสถานที่จำหน่ายอาหารและเครื่องดื่ม",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-07-21"
-    },
-    {
-      "SnapshotRow": 145,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-23"
-    },
-    {
-      "SnapshotRow": 146,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เมืองร้อยเอ็ด",
-      "Subdistrict": "ในเมือง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 147,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ห้วยเม็ก",
-      "Subdistrict": "ห้วยเม็ก",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-11"
-    },
-    {
-      "SnapshotRow": 148,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "เชียงยืน",
-      "Subdistrict": "เชียงยืน",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-27"
-    },
-    {
-      "SnapshotRow": 149,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "กันทรวิชัย",
-      "Subdistrict": "โคกพระ",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-29"
-    },
-    {
-      "SnapshotRow": 150,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "นาดูน",
-      "Subdistrict": "นาดูน",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-07-31"
-    },
-    {
-      "SnapshotRow": 151,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "จตุรพักตรพิมาน",
-      "Subdistrict": "หัวช้าง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-11"
-    },
-    {
-      "SnapshotRow": 152,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "หนองฮี",
-      "Subdistrict": "หนองฮี",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-04-01"
-    },
-    {
-      "SnapshotRow": 153,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "หนองพอก",
-      "Subdistrict": "หนองพอก",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-09"
-    },
-    {
-      "SnapshotRow": 154,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "โพนทราย",
-      "Subdistrict": "โพนทราย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-16"
-    },
-    {
-      "SnapshotRow": 155,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-04-17"
-    },
-    {
-      "SnapshotRow": 156,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "พนมไพร",
-      "Subdistrict": "พนมไพร",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-05"
-    },
-    {
-      "SnapshotRow": 157,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ห้วยผึ้ง",
-      "Subdistrict": "นิคมห้วยผึ้ง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-11-30"
-    },
-    {
-      "SnapshotRow": 158,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "พนมไพร",
-      "Subdistrict": "พนมไพร",
-      "Type": "อาคารสำนักงาน",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-11"
-    },
-    {
-      "SnapshotRow": 159,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "นาเชือก",
-      "Subdistrict": "นาเชือก",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-27"
-    },
-    {
-      "SnapshotRow": 160,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "บ้านไผ่",
-      "Subdistrict": "ในเมือง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-11-02"
-    },
-    {
-      "SnapshotRow": 161,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "คำม่วง",
-      "Subdistrict": "ทุ่งคลอง",
-      "Type": "อาคารสถานศึกษา",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-14"
-    },
-    {
-      "SnapshotRow": 162,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "วาปีปทุม",
-      "Subdistrict": "งัวบา",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-08-03"
-    },
-    {
-      "SnapshotRow": 163,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เกษตรวิสัย",
-      "Subdistrict": "เกษตรวิสัย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 164,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "สุวรรณภูมิ",
-      "Subdistrict": "สระคู",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-09"
-    },
-    {
-      "SnapshotRow": 165,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "พล",
-      "Subdistrict": "เมืองพล",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-27"
-    },
-    {
-      "SnapshotRow": 166,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "อาจสามารถ",
-      "Subdistrict": "อาจสามารถ",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-09"
-    },
-    {
-      "SnapshotRow": 167,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "พนมไพร",
-      "Subdistrict": "โพธิ์ชัย",
-      "Type": "อาคารสำนักงาน",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-11"
-    },
-    {
-      "SnapshotRow": 168,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ท่าคันโท",
-      "Subdistrict": "นาตาล",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-09"
-    },
-    {
-      "SnapshotRow": 169,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ยางตลาด",
-      "Subdistrict": "ยางตลาด",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-06"
-    },
-    {
-      "SnapshotRow": 170,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เสลภูมิ",
-      "Subdistrict": "ขวัญเมือง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-09"
-    },
-    {
-      "SnapshotRow": 171,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "ชื่นชม",
-      "Subdistrict": "ชื่นชม",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-07-27"
-    },
-    {
-      "SnapshotRow": 172,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "พนมไพร",
-      "Subdistrict": "พนมไพร",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-15"
-    },
-    {
-      "SnapshotRow": 173,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ร่องคำ",
-      "Subdistrict": "ร่องคำ",
-      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-16"
-    },
-    {
-      "SnapshotRow": 174,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เมืองสรวง",
-      "Subdistrict": "หนองผือ",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-09"
-    },
-    {
-      "SnapshotRow": 175,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "ธวัชบุรี",
-      "Subdistrict": "ธงธานี",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-11"
-    },
-    {
-      "SnapshotRow": 176,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "แวงใหญ่",
-      "Subdistrict": "ใหม่นาเพียง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-05-18"
-    },
-    {
-      "SnapshotRow": 177,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เกษตรวิสัย",
-      "Subdistrict": "เกษตรวิสัย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 178,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "เมืองขอนแก่น",
-      "Subdistrict": "ในเมือง",
-      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-04-17"
-    },
-    {
-      "SnapshotRow": 179,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ฆ้องชัย",
-      "Subdistrict": "ฆ้องชัยพัฒนา",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-23"
-    },
-    {
-      "SnapshotRow": 180,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "กุดรัง",
-      "Subdistrict": "กุดรัง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-16"
-    },
-    {
-      "SnapshotRow": 181,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "เขาวง",
-      "Subdistrict": "คุ้มเก่า",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-09"
-    },
-    {
-      "SnapshotRow": 182,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "เมืองกาฬสินธุ์",
-      "Subdistrict": "กาฬสินธุ์",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-15"
-    },
-    {
-      "SnapshotRow": 183,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "สีชมพู",
-      "Subdistrict": "วังเพิ่ม",
-      "Type": "อาคารสำนักงาน",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-10"
-    },
-    {
-      "SnapshotRow": 184,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "พนมไพร",
-      "Subdistrict": "พนมไพร",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-05"
-    },
-    {
-      "SnapshotRow": 185,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เมืองร้อยเอ็ด",
-      "Subdistrict": "ในเมือง",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-15"
-    },
-    {
-      "SnapshotRow": 186,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "เมืองมหาสารคาม",
-      "Subdistrict": "ตลาด",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-21"
-    },
-    {
-      "SnapshotRow": 187,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "กระนวน",
-      "Subdistrict": "หนองโก",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-11-03"
-    },
-    {
-      "SnapshotRow": 188,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "พนมไพร",
-      "Subdistrict": "พนมไพร",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-15"
-    },
-    {
-      "SnapshotRow": 189,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เชียงขวัญ",
-      "Subdistrict": "พระธาตุ",
-      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-11"
-    },
-    {
-      "SnapshotRow": 190,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ขอนแก่น",
-      "District": "แวงใหญ่",
-      "Subdistrict": "คอนฉิม",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-05-12"
-    },
-    {
-      "SnapshotRow": 191,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "แวงน้อย",
@@ -1917,177 +1017,37 @@
       "SelfAssessment": "2026-11-06"
     },
     {
-      "SnapshotRow": 192,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "เขาวง",
-      "Subdistrict": "คุ้มเก่า",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-15"
-    },
-    {
-      "SnapshotRow": 193,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ร่องคำ",
-      "Subdistrict": "ร่องคำ",
-      "Type": "อาคารสถานศึกษา",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-13"
-    },
-    {
-      "SnapshotRow": 194,
+      "SnapshotRow": 102,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
-      "District": "พล",
-      "Subdistrict": "เมืองพล",
-      "Type": "สถานบริการสาธารณสุข",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ท่าพระ",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-27"
+      "SelfAssessment": "2026-03-06"
     },
     {
-      "SnapshotRow": 195,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เกษตรวิสัย",
-      "Subdistrict": "เกษตรวิสัย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 196,
+      "SnapshotRow": 103,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
-      "District": "กันทรวิชัย",
-      "Subdistrict": "โคกพระ",
+      "District": "พยัคฆภูมิพิสัย",
+      "Subdistrict": "ปะหลาน",
       "Type": "สถานบริการสาธารณสุข",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-28"
+      "SelfAssessment": "2026-01-23"
     },
     {
-      "SnapshotRow": 197,
+      "SnapshotRow": 104,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
-      "District": "วาปีปทุม",
-      "Subdistrict": "ขามป้อม",
+      "District": "บรบือ",
+      "Subdistrict": "บรบือ",
       "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
       "EvaluationResult": "ผ่าน",
       "SelfAssessment": "2026-08-03"
     },
     {
-      "SnapshotRow": 198,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "หนองกุงศรี",
-      "Subdistrict": "หนองหิน",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-08-13"
-    },
-    {
-      "SnapshotRow": 199,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "คำม่วง",
-      "Subdistrict": "ทุ่งคลอง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-01"
-    },
-    {
-      "SnapshotRow": 200,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "ยางสีสุราช",
-      "Subdistrict": "ยางสีสุราช",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-22"
-    },
-    {
-      "SnapshotRow": 201,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "เมืองมหาสารคาม",
-      "Subdistrict": "ตลาด",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-06-04"
-    },
-    {
-      "SnapshotRow": 202,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ยางตลาด",
-      "Subdistrict": "ยางตลาด",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-06"
-    },
-    {
-      "SnapshotRow": 203,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ห้วยผึ้ง",
-      "Subdistrict": "นิคมห้วยผึ้ง",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-19"
-    },
-    {
-      "SnapshotRow": 204,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "เขาวง",
-      "Subdistrict": "คุ้มเก่า",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-11"
-    },
-    {
-      "SnapshotRow": 205,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "เมืองกาฬสินธุ์",
-      "Subdistrict": "กาฬสินธุ์",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-15"
-    },
-    {
-      "SnapshotRow": 206,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "มหาสารคาม",
-      "District": "ชื่นชม",
-      "Subdistrict": "ชื่นชม",
-      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-23"
-    },
-    {
-      "SnapshotRow": 207,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "สุวรรณภูมิ",
-      "Subdistrict": "สระคู",
-      "Type": "อาคารสำนักงาน",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-09"
-    },
-    {
-      "SnapshotRow": 208,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เกษตรวิสัย",
-      "Subdistrict": "เกษตรวิสัย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-10"
-    },
-    {
-      "SnapshotRow": 209,
+      "SnapshotRow": 105,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ขอนแก่น",
       "District": "เมืองขอนแก่น",
@@ -2097,37 +1057,157 @@
       "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 210,
+      "SnapshotRow": 106,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ท่าพระ",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-16"
+    },
+    {
+      "SnapshotRow": 107,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ศิลา",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-04-20"
+    },
+    {
+      "SnapshotRow": 108,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "เมืองกาฬสินธุ์",
+      "Subdistrict": "กาฬสินธุ์",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-07-20"
+    },
+    {
+      "SnapshotRow": 109,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ในเมือง",
+      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-04-17"
+    },
+    {
+      "SnapshotRow": 110,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ท่าพระ",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-03-06"
+    },
+    {
+      "SnapshotRow": 111,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "คำม่วง",
+      "Subdistrict": "ทุ่งคลอง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-09-11"
+    },
+    {
+      "SnapshotRow": 112,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เมยวดี",
+      "Subdistrict": "เมยวดี",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-08"
+    },
+    {
+      "SnapshotRow": 113,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ทุ่งเขาหลวง",
+      "Subdistrict": "ทุ่งเขาหลวง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-13"
+    },
+    {
+      "SnapshotRow": 114,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "เมืองมหาสารคาม",
+      "Subdistrict": "แวงน่าง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-05-25"
+    },
+    {
+      "SnapshotRow": 115,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "พนมไพร",
+      "Subdistrict": "โคกสว่าง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-11"
+    },
+    {
+      "SnapshotRow": 116,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ในเมือง",
+      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-04-17"
+    },
+    {
+      "SnapshotRow": 117,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "พนมไพร",
+      "Subdistrict": "พนมไพร",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-05"
+    },
+    {
+      "SnapshotRow": 118,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "วาปีปทุม",
-      "Subdistrict": "ขามป้อม",
-      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "Subdistrict": "หนองแสง",
+      "Type": "สถานบริการสาธารณสุข",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-08-03"
+      "SelfAssessment": "2026-02-11"
     },
     {
-      "SnapshotRow": 211,
+      "SnapshotRow": 119,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
-      "District": "ศรีสมเด็จ",
-      "Subdistrict": "ศรีสมเด็จ",
+      "District": "พนมไพร",
+      "Subdistrict": "พนมไพร",
       "Type": "สถานบริการสาธารณสุข",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-12-22"
+      "SelfAssessment": "2026-01-05"
     },
     {
-      "SnapshotRow": 212,
+      "SnapshotRow": 120,
       "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ห้วยเม็ก",
-      "Subdistrict": "ห้วยเม็ก",
+      "Province": "ขอนแก่น",
+      "District": "แวงน้อย",
+      "Subdistrict": "แวงน้อย",
       "Type": "สถานบริการสาธารณสุข",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-21"
+      "SelfAssessment": "2026-11-16"
     },
     {
-      "SnapshotRow": 213,
+      "SnapshotRow": 121,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "เกษตรวิสัย",
@@ -2137,67 +1217,107 @@
       "SelfAssessment": "2026-02-10"
     },
     {
-      "SnapshotRow": 214,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "โพนทราย",
-      "Subdistrict": "โพนทราย",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-02-16"
-    },
-    {
-      "SnapshotRow": 215,
+      "SnapshotRow": 122,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "กาฬสินธุ์",
-      "District": "เมืองกาฬสินธุ์",
-      "Subdistrict": "กาฬสินธุ์",
+      "District": "ฆ้องชัย",
+      "Subdistrict": "ฆ้องชัยพัฒนา",
       "Type": "สถานบริการสาธารณสุข",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-01-15"
+      "SelfAssessment": "2026-09-28"
     },
     {
-      "SnapshotRow": 216,
+      "SnapshotRow": 123,
       "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "เมืองกาฬสินธุ์",
-      "Subdistrict": "กาฬสินธุ์",
-      "Type": "สถานบริการสาธารณสุข",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-09-11"
-    },
-    {
-      "SnapshotRow": 217,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เมืองร้อยเอ็ด",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
       "Subdistrict": "ในเมือง",
-      "Type": "สถานบริการสาธารณสุข",
+      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-04-08"
+      "SelfAssessment": "2026-04-17"
     },
     {
-      "SnapshotRow": 218,
+      "SnapshotRow": 124,
       "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "กาฬสินธุ์",
-      "District": "ท่าคันโท",
-      "Subdistrict": "กุงเก่า",
-      "Type": "อาคารสถานศึกษา",
-      "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-10-14"
-    },
-    {
-      "SnapshotRow": 219,
-      "HealthZone": "เขตสุขภาพที่ 7",
-      "Province": "ร้อยเอ็ด",
-      "District": "เมืองร้อยเอ็ด",
-      "Subdistrict": "ในเมือง",
+      "Province": "มหาสารคาม",
+      "District": "เชียงยืน",
+      "Subdistrict": "เชียงยืน",
       "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
       "EvaluationResult": "ผ่าน",
-      "SelfAssessment": "2026-03-10"
+      "SelfAssessment": "2026-03-16"
     },
     {
-      "SnapshotRow": 220,
+      "SnapshotRow": 125,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "แกดำ",
+      "Subdistrict": "แกดำ",
+      "Type": "อาคารสำนักงาน",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-03"
+    },
+    {
+      "SnapshotRow": 126,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "ชื่นชม",
+      "Subdistrict": "ชื่นชม",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-07-27"
+    },
+    {
+      "SnapshotRow": 127,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "กมลาไสย",
+      "Subdistrict": "กมลาไสย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-06-25"
+    },
+    {
+      "SnapshotRow": 128,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "เมืองกาฬสินธุ์",
+      "Subdistrict": "ไผ่",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-04-02"
+    },
+    {
+      "SnapshotRow": 129,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "เมืองมหาสารคาม",
+      "Subdistrict": "",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-05-08"
+    },
+    {
+      "SnapshotRow": 130,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ธวัชบุรี",
+      "Subdistrict": "ธงธานี",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-28"
+    },
+    {
+      "SnapshotRow": 131,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "สุวรรณภูมิ",
+      "Subdistrict": "ทุ่งศรีเมือง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-09"
+    },
+    {
+      "SnapshotRow": 132,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "กุดรัง",
@@ -2207,7 +1327,67 @@
       "SelfAssessment": "2026-01-20"
     },
     {
-      "SnapshotRow": 221,
+      "SnapshotRow": 133,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "สมเด็จ",
+      "Subdistrict": "สมเด็จ",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-09-28"
+    },
+    {
+      "SnapshotRow": 134,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "นาคู",
+      "Subdistrict": "นาคู",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-19"
+    },
+    {
+      "SnapshotRow": 135,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ปทุมรัตต์",
+      "Subdistrict": "บัวแดง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-09"
+    },
+    {
+      "SnapshotRow": 136,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "โกสุมพิสัย",
+      "Subdistrict": "หัวขวาง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-27"
+    },
+    {
+      "SnapshotRow": 137,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "กุฉินารายณ์",
+      "Subdistrict": "บัวขาว",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-21"
+    },
+    {
+      "SnapshotRow": 138,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ท่าพระ",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-12"
+    },
+    {
+      "SnapshotRow": 139,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "ร้อยเอ็ด",
       "District": "สุวรรณภูมิ",
@@ -2217,7 +1397,917 @@
       "SelfAssessment": "2026-02-10"
     },
     {
+      "SnapshotRow": 140,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "พนมไพร",
+      "Subdistrict": "สระแก้ว",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-11"
+    },
+    {
+      "SnapshotRow": 141,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "โพนทอง",
+      "Subdistrict": "แวง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-11"
+    },
+    {
+      "SnapshotRow": 142,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ในเมือง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-15"
+    },
+    {
+      "SnapshotRow": 143,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "เมืองมหาสารคาม",
+      "Subdistrict": "แก่งเลิงจาน",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-05-08"
+    },
+    {
+      "SnapshotRow": 144,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ธวัชบุรี",
+      "Subdistrict": "ธงธานี",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-28"
+    },
+    {
+      "SnapshotRow": 145,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "โกสุมพิสัย",
+      "Subdistrict": "หัวขวาง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-27"
+    },
+    {
+      "SnapshotRow": 146,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ท่าพระ",
+      "Type": "อาคารสถานศึกษา",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-12"
+    },
+    {
+      "SnapshotRow": 147,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ในเมือง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-22"
+    },
+    {
+      "SnapshotRow": 148,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "เมืองมหาสารคาม",
+      "Subdistrict": "แวงน่าง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-05-12"
+    },
+    {
+      "SnapshotRow": 149,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ธวัชบุรี",
+      "Subdistrict": "ธงธานี",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-28"
+    },
+    {
+      "SnapshotRow": 150,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เมืองร้อยเอ็ด",
+      "Subdistrict": "ในเมือง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-03-10"
+    },
+    {
+      "SnapshotRow": 151,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ท่าคันโท",
+      "Subdistrict": "กุงเก่า",
+      "Type": "อาคารสถานศึกษา",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-14"
+    },
+    {
+      "SnapshotRow": 152,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "เมืองเก่า",
+      "Type": "อาคารสถานที่จำหน่ายอาหารและเครื่องดื่ม",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-07-21"
+    },
+    {
+      "SnapshotRow": 153,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ในเมือง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-23"
+    },
+    {
+      "SnapshotRow": 154,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เมืองร้อยเอ็ด",
+      "Subdistrict": "ในเมือง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-10"
+    },
+    {
+      "SnapshotRow": 155,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ห้วยเม็ก",
+      "Subdistrict": "ห้วยเม็ก",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-09-11"
+    },
+    {
+      "SnapshotRow": 156,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "เชียงยืน",
+      "Subdistrict": "เชียงยืน",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-27"
+    },
+    {
+      "SnapshotRow": 157,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "กันทรวิชัย",
+      "Subdistrict": "โคกพระ",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-29"
+    },
+    {
+      "SnapshotRow": 158,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "นาดูน",
+      "Subdistrict": "นาดูน",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-07-31"
+    },
+    {
+      "SnapshotRow": 159,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "จตุรพักตรพิมาน",
+      "Subdistrict": "หัวช้าง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-11"
+    },
+    {
+      "SnapshotRow": 160,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "หนองฮี",
+      "Subdistrict": "หนองฮี",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-04-01"
+    },
+    {
+      "SnapshotRow": 161,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "หนองพอก",
+      "Subdistrict": "หนองพอก",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-09"
+    },
+    {
+      "SnapshotRow": 162,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "โพนทราย",
+      "Subdistrict": "โพนทราย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-16"
+    },
+    {
+      "SnapshotRow": 163,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ในเมือง",
+      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-04-17"
+    },
+    {
+      "SnapshotRow": 164,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "พนมไพร",
+      "Subdistrict": "พนมไพร",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-05"
+    },
+    {
+      "SnapshotRow": 165,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ห้วยผึ้ง",
+      "Subdistrict": "นิคมห้วยผึ้ง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-11-30"
+    },
+    {
+      "SnapshotRow": 166,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "พนมไพร",
+      "Subdistrict": "พนมไพร",
+      "Type": "อาคารสำนักงาน",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-11"
+    },
+    {
+      "SnapshotRow": 167,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "นาเชือก",
+      "Subdistrict": "นาเชือก",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-27"
+    },
+    {
+      "SnapshotRow": 168,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "บ้านไผ่",
+      "Subdistrict": "ในเมือง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-11-02"
+    },
+    {
+      "SnapshotRow": 169,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "คำม่วง",
+      "Subdistrict": "ทุ่งคลอง",
+      "Type": "อาคารสถานศึกษา",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-09-14"
+    },
+    {
+      "SnapshotRow": 170,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "วาปีปทุม",
+      "Subdistrict": "งัวบา",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-08-03"
+    },
+    {
+      "SnapshotRow": 171,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เกษตรวิสัย",
+      "Subdistrict": "เกษตรวิสัย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-10"
+    },
+    {
+      "SnapshotRow": 172,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "สุวรรณภูมิ",
+      "Subdistrict": "สระคู",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-09"
+    },
+    {
+      "SnapshotRow": 173,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "พล",
+      "Subdistrict": "เมืองพล",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-27"
+    },
+    {
+      "SnapshotRow": 174,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "อาจสามารถ",
+      "Subdistrict": "อาจสามารถ",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-09"
+    },
+    {
+      "SnapshotRow": 175,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "พนมไพร",
+      "Subdistrict": "โพธิ์ชัย",
+      "Type": "อาคารสำนักงาน",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-11"
+    },
+    {
+      "SnapshotRow": 176,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ท่าคันโท",
+      "Subdistrict": "นาตาล",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-09"
+    },
+    {
+      "SnapshotRow": 177,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ยางตลาด",
+      "Subdistrict": "ยางตลาด",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-06"
+    },
+    {
+      "SnapshotRow": 178,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เสลภูมิ",
+      "Subdistrict": "ขวัญเมือง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-09"
+    },
+    {
+      "SnapshotRow": 179,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "ชื่นชม",
+      "Subdistrict": "ชื่นชม",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-07-27"
+    },
+    {
+      "SnapshotRow": 180,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "พนมไพร",
+      "Subdistrict": "พนมไพร",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-15"
+    },
+    {
+      "SnapshotRow": 181,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ร่องคำ",
+      "Subdistrict": "ร่องคำ",
+      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-16"
+    },
+    {
+      "SnapshotRow": 182,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เมืองสรวง",
+      "Subdistrict": "หนองผือ",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-09"
+    },
+    {
+      "SnapshotRow": 183,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ธวัชบุรี",
+      "Subdistrict": "ธงธานี",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-11"
+    },
+    {
+      "SnapshotRow": 184,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "แวงใหญ่",
+      "Subdistrict": "ใหม่นาเพียง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-05-18"
+    },
+    {
+      "SnapshotRow": 185,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เกษตรวิสัย",
+      "Subdistrict": "เกษตรวิสัย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-10"
+    },
+    {
+      "SnapshotRow": 186,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ในเมือง",
+      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-04-17"
+    },
+    {
+      "SnapshotRow": 187,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ธวัชบุรี",
+      "Subdistrict": "ธงธานี",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-28"
+    },
+    {
+      "SnapshotRow": 188,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ฆ้องชัย",
+      "Subdistrict": "ฆ้องชัยพัฒนา",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-09-23"
+    },
+    {
+      "SnapshotRow": 189,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "กุดรัง",
+      "Subdistrict": "กุดรัง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-16"
+    },
+    {
+      "SnapshotRow": 190,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "เขาวง",
+      "Subdistrict": "คุ้มเก่า",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-09"
+    },
+    {
+      "SnapshotRow": 191,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "เมืองกาฬสินธุ์",
+      "Subdistrict": "กาฬสินธุ์",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-15"
+    },
+    {
+      "SnapshotRow": 192,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "สีชมพู",
+      "Subdistrict": "วังเพิ่ม",
+      "Type": "อาคารสำนักงาน",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-09-10"
+    },
+    {
+      "SnapshotRow": 193,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "พนมไพร",
+      "Subdistrict": "พนมไพร",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-05"
+    },
+    {
+      "SnapshotRow": 194,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เมืองร้อยเอ็ด",
+      "Subdistrict": "ในเมือง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-15"
+    },
+    {
+      "SnapshotRow": 195,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "เมืองมหาสารคาม",
+      "Subdistrict": "ตลาด",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-21"
+    },
+    {
+      "SnapshotRow": 196,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "กระนวน",
+      "Subdistrict": "หนองโก",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-11-03"
+    },
+    {
+      "SnapshotRow": 197,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "พนมไพร",
+      "Subdistrict": "พนมไพร",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-15"
+    },
+    {
+      "SnapshotRow": 198,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เชียงขวัญ",
+      "Subdistrict": "พระธาตุ",
+      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-11"
+    },
+    {
+      "SnapshotRow": 199,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "แวงใหญ่",
+      "Subdistrict": "คอนฉิม",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-05-12"
+    },
+    {
+      "SnapshotRow": 200,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "แวงน้อย",
+      "Subdistrict": "ละหานนา",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-11-06"
+    },
+    {
+      "SnapshotRow": 201,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "เขาวง",
+      "Subdistrict": "คุ้มเก่า",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-15"
+    },
+    {
+      "SnapshotRow": 202,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ร่องคำ",
+      "Subdistrict": "ร่องคำ",
+      "Type": "อาคารสถานศึกษา",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-13"
+    },
+    {
+      "SnapshotRow": 203,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "พล",
+      "Subdistrict": "เมืองพล",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-27"
+    },
+    {
+      "SnapshotRow": 204,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เกษตรวิสัย",
+      "Subdistrict": "เกษตรวิสัย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-10"
+    },
+    {
+      "SnapshotRow": 205,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "กันทรวิชัย",
+      "Subdistrict": "โคกพระ",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-28"
+    },
+    {
+      "SnapshotRow": 206,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "วาปีปทุม",
+      "Subdistrict": "ขามป้อม",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-08-03"
+    },
+    {
+      "SnapshotRow": 207,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "หนองกุงศรี",
+      "Subdistrict": "หนองหิน",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-08-13"
+    },
+    {
+      "SnapshotRow": 208,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "คำม่วง",
+      "Subdistrict": "ทุ่งคลอง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-01"
+    },
+    {
+      "SnapshotRow": 209,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "ยางสีสุราช",
+      "Subdistrict": "ยางสีสุราช",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-22"
+    },
+    {
+      "SnapshotRow": 210,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "เมืองมหาสารคาม",
+      "Subdistrict": "ตลาด",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-06-04"
+    },
+    {
+      "SnapshotRow": 211,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ยางตลาด",
+      "Subdistrict": "ยางตลาด",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-06"
+    },
+    {
+      "SnapshotRow": 212,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ห้วยผึ้ง",
+      "Subdistrict": "นิคมห้วยผึ้ง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-19"
+    },
+    {
+      "SnapshotRow": 213,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "เขาวง",
+      "Subdistrict": "คุ้มเก่า",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-09-11"
+    },
+    {
+      "SnapshotRow": 214,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "เมืองกาฬสินธุ์",
+      "Subdistrict": "กาฬสินธุ์",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-15"
+    },
+    {
+      "SnapshotRow": 215,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "ชื่นชม",
+      "Subdistrict": "ชื่นชม",
+      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-23"
+    },
+    {
+      "SnapshotRow": 216,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "สุวรรณภูมิ",
+      "Subdistrict": "สระคู",
+      "Type": "อาคารสำนักงาน",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-09"
+    },
+    {
+      "SnapshotRow": 217,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เกษตรวิสัย",
+      "Subdistrict": "เกษตรวิสัย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-10"
+    },
+    {
+      "SnapshotRow": 218,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ขอนแก่น",
+      "District": "เมืองขอนแก่น",
+      "Subdistrict": "ในเมือง",
+      "Type": "ศูนย์ประชุม หอประชุม ห้องประชุม ศูนย์แสดงสินค้า",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-04-17"
+    },
+    {
+      "SnapshotRow": 219,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "วาปีปทุม",
+      "Subdistrict": "ขามป้อม",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-08-03"
+    },
+    {
+      "SnapshotRow": 220,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "ศรีสมเด็จ",
+      "Subdistrict": "ศรีสมเด็จ",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-12-22"
+    },
+    {
+      "SnapshotRow": 221,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ห้วยเม็ก",
+      "Subdistrict": "ห้วยเม็ก",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-21"
+    },
+    {
       "SnapshotRow": 222,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เกษตรวิสัย",
+      "Subdistrict": "เกษตรวิสัย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-10"
+    },
+    {
+      "SnapshotRow": 223,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "โพนทราย",
+      "Subdistrict": "โพนทราย",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-16"
+    },
+    {
+      "SnapshotRow": 224,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "เมืองกาฬสินธุ์",
+      "Subdistrict": "กาฬสินธุ์",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-15"
+    },
+    {
+      "SnapshotRow": 225,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "เมืองกาฬสินธุ์",
+      "Subdistrict": "กาฬสินธุ์",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-09-11"
+    },
+    {
+      "SnapshotRow": 226,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เมืองร้อยเอ็ด",
+      "Subdistrict": "ในเมือง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-04-08"
+    },
+    {
+      "SnapshotRow": 227,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "กาฬสินธุ์",
+      "District": "ท่าคันโท",
+      "Subdistrict": "กุงเก่า",
+      "Type": "อาคารสถานศึกษา",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-10-14"
+    },
+    {
+      "SnapshotRow": 228,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "เมืองร้อยเอ็ด",
+      "Subdistrict": "ในเมือง",
+      "Type": "อาคารสถานพัฒนาเด็กปฐมวัย",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-03-10"
+    },
+    {
+      "SnapshotRow": 229,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "มหาสารคาม",
+      "District": "กุดรัง",
+      "Subdistrict": "กุดรัง",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-01-20"
+    },
+    {
+      "SnapshotRow": 230,
+      "HealthZone": "เขตสุขภาพที่ 7",
+      "Province": "ร้อยเอ็ด",
+      "District": "สุวรรณภูมิ",
+      "Subdistrict": "สระคู",
+      "Type": "สถานบริการสาธารณสุข",
+      "EvaluationResult": "ผ่าน",
+      "SelfAssessment": "2026-02-10"
+    },
+    {
+      "SnapshotRow": 231,
       "HealthZone": "เขตสุขภาพที่ 7",
       "Province": "มหาสารคาม",
       "District": "โกสุมพิสัย",
