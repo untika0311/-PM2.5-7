@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "acceptedAt": "2027-01-02T01:19:17.032Z",
+  "acceptedTargets": [
+    "personal"
+  ],
+  "edition": "personal-images-v1",
+  "acceptedBatches": [
+    0,
+    1
+  ]
+}
